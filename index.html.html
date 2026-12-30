@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مراجعة فيزياء ثالث ثانوي — النسخة الشاملة v7 (ملخص كامل لكل درس + 20 سؤال)</title>
+<meta name="claude:search" content="مراجعة واختبار تفاعلي شامل لفيزياء ثالث ثانوي مع ملخص كامل لكل درس، شروحات واختبارات محمد زيادة، وبنك 20 سؤال يتحدث تلقائياً.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f6fb;--card:#fff;--ink:#14213d;--mute:#56627a;--acc:#3b4cca;
+  --line:#d5ddea;--ok:#0f7b4f;--no:#b3261e;--warn-bg:#fff8e6;--warn-b:#d97706;--warn-ink:#92400e;
+  --tip-bg:#eef6ff;--tip-b:#2563eb;--tip-ink:#1e3a8a;
+  --sum-bg:#f1f5f9;--sum-b:#0f7b4f;--sum-ink:#0f3d2e;
+  --svg-bg:#f8fafc;
+  color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --bg:#0f1626;--card:#18213a;--ink:#e8edf8;--mute:#a7b2cb;--acc:#8e9bff;
+    --line:#2c3859;--ok:#56d39b;--no:#ff8a80;--warn-bg:#2a2010;--warn-b:#f59e0b;--warn-ink:#fcd34d;
+    --tip-bg:#162544;--tip-b:#60a5fa;--tip-ink:#bfdbfe;
+    --sum-bg:#102a24;--sum-b:#34d399;--sum-ink:#a7f3d0;
+    --svg-bg:#111827;
+    color-scheme:dark
+  }
+}
+:root[data-theme=dark]{
+  --bg:#0f1626;--card:#18213a;--ink:#e8edf8;--mute:#a7b2cb;--acc:#8e9bff;
+  --line:#2c3859;--ok:#56d39b;--no:#ff8a80;--warn-bg:#2a2010;--warn-b:#f59e0b;--warn-ink:#fcd34d;
+  --tip-bg:#162544;--tip-b:#60a5fa;--tip-ink:#bfdbfe;
+  --sum-bg:#102a24;--sum-b:#34d399;--sum-ink:#a7f3d0;
+  --svg-bg:#111827;
+  color-scheme:dark
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.88 Tajawal,Tahoma,sans-serif}
+main{max-width:820px;margin:auto;padding:16px}
+.top-bar{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{margin:8px 0 4px;font-size:1.75rem}
+.sub{margin:0 0 10px;color:var(--mute);font-size:0.95rem}
+.spec{height:6px;border-radius:3px;background:linear-gradient(90deg,#7b2ff7,#2563eb,#10b981,#facc15,#f97316,#ef4444)}
+nav{display:flex;gap:8px;margin:14px 0;flex-wrap:wrap}
+button{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:10px;padding:8px 14px;cursor:pointer;transition:0.15s}
+button:hover:not(:disabled){border-color:var(--acc)}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--acc)}
+nav button{flex:1;min-width:140px;font-weight:700}
+nav button[aria-pressed=true]{border-color:var(--acc);color:var(--acc);background:rgba(59,76,202,0.08)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:14px 0;padding:12px 16px}
+summary{font-weight:800;cursor:pointer;font-size:1.15rem}
+h3{margin:20px 0 8px;color:var(--acc);font-size:1.12rem;border-bottom:1px solid var(--line);padding-bottom:4px}
+.lesson-card{background:rgba(59,76,202,0.03);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
+.law{background:var(--tip-bg);border-right:4px solid var(--tip-b);color:var(--tip-ink);padding:10px 14px;border-radius:8px;margin:10px 0;font-size:0.96rem}
+.summary-box{background:var(--sum-bg);border-right:4px solid var(--sum-b);color:var(--sum-ink);padding:10px 14px;border-radius:8px;margin:10px 0;font-size:0.95rem}
+.summary-box b{display:block;margin-bottom:4px}
+.ex-box{border:1px dashed var(--line);border-radius:8px;padding:10px 12px;margin:10px 0;background:rgba(15,123,79,0.03)}
+.ex-box b{color:var(--ok)}
+li{margin:6px 0}
+bdi{direction:ltr;unicode-bidi:isolate;font-weight:700;color:var(--acc)}
+.warn{background:var(--warn-bg);border-right:4px solid var(--warn-b);color:var(--warn-ink);padding:10px 14px;border-radius:8px;margin:12px 0;font-size:0.95rem}
+.warn b{display:block;margin-bottom:4px}
+.fig{background:var(--svg-bg);border:1px solid var(--line);border-radius:10px;padding:10px;margin:12px 0;text-align:center}
+.fig svg{max-width:100%;height:auto;display:block;margin:auto}
+.fig figcaption{font-size:0.88rem;color:var(--mute);margin-top:6px}
+.badge{display:inline-block;padding:2px 8px;border-radius:6px;font-size:0.8rem;font-weight:700;margin-inline-end:6px;background:rgba(59,76,202,0.12);color:var(--acc)}
+.opt{display:block;width:100%;text-align:right;margin:8px 0}
+.opt.ok{border-color:var(--ok);color:var(--ok);font-weight:700}
+.opt.no{border-color:var(--no);color:var(--no)}
+.mute{color:var(--mute)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.pct-box{text-align:center;background:var(--card);border:2px solid var(--acc);border-radius:16px;padding:18px;margin:14px 0}
+.pct{font-size:2.8rem;font-weight:800;color:var(--acc);line-height:1.1;margin:0}
+.pct-bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden;margin:12px 0 6px}
+.pct-fill{height:100%;border-radius:5px;transition:width 0.4s}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:0.93rem}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:right}
+th{background:rgba(59,76,202,0.08);color:var(--acc)}
+.q-strip{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.q-dot{width:34px;height:34px;padding:0;border-radius:8px;font-size:0.85rem;font-weight:700}
+.q-dot.cur{border-color:var(--acc);background:rgba(59,76,202,0.14);color:var(--acc)}
+.q-dot.done-ok{border-color:var(--ok);background:rgba(15,123,79,0.14);color:var(--ok)}
+.q-dot.done-no{border-color:var(--no);background:rgba(179,38,30,0.14);color:var(--no)}
+.m-test-q{border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;background:var(--card)}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<div class="top-bar">
+  <div>
+    <h1>ليلة اختبار الفيزياء — النسخة الشاملة v7</h1>
+    <p class="sub">ثالث ثانوي — ملخص كامل لكل درس + مسائل محلولة متعددة + شروحات واختبارات محمد زيادة + اختبار متجدد من 20 سؤال.</p>
+  </div>
+  <button id="themeBtn" type="button" aria-label="تبديل الوضع الليلي">🌓 الوضع</button>
+</div>
+<div class="spec"></div>
+
+<nav>
+  <button id="tL" type="button" aria-pressed="true">الشرح والرسومات</button>
+  <button id="tM" type="button" aria-pressed="false">محمد زيادة شرح</button>
+  <button id="tMQ" type="button" aria-pressed="false">اختبارات محمد زيادة</button>
+  <button id="tQ" type="button" aria-pressed="false">اختبرني (20)</button>
+</nav>
+
+<section id="learn">
+<div class="actions">
+  <button id="expandAll" type="button">فتح جميع الوحدات</button>
+  <button id="collapseAll" type="button">طي جميع الوحدات</button>
+</div>
+<p class="mute">كل درس يحتوي على: <b>ملخص شامل للدرس</b> + <b>القوانين</b> + <b>أفكار رئيسية</b> + <b>مسائل محلولة متنوعة</b>.</p>
+
+<!-- ==================== الوحدة 1 ==================== -->
+<details open>
+<summary>1. الانكسار والعدسات</summary>
+
+<h3>1-1 انكسار الضوء</h3>
+<div class="lesson-card">
+  <div class="summary-box">
+    <b>📋 ملخص الدرس 1-1:</b>
+    ينكسر الضوء عند عبوره بين وسطين مختلفين في معامل الانكسار بسبب تغير سرعته وطوله الموجي، بينما يظل <b>التردد f ثابتاً</b>. إذا انتقل إلى وسط أكبر معامل يبطئ ويقترب من العمود المقام، وإذا انتقل إلى وسط أصغر معامل يسرّع ويبتعد. عند تجاوز الزاوية الحرجة في الوسط الأكبر يحدث الانعكاس الكلي الداخلي (الألياف البصرية).
+  </div>
+  <div class="law">
+    • <bdi>n = c / v</bdi> &nbsp;|&nbsp; • <bdi>n₁ sin θ₁ = n₂ sin θ₂</bdi> &nbsp;|&nbsp; • <bdi>sin θc = n₂ / n₁</bdi> (حيث <bdi>n₁ &gt; n₂</bdi>) &nbsp;|&nbsp; • <bdi>λ₂ = λ₁ / n</bdi>
+  </div>
+  <ul>
+    <li><b>السقوط العمودي:</b> <bdi>θ₁ = 0°</bdi> ← لا ينحرف، لكن سرعته وطوله الموجي يتغيران.</li>
+    <li><b>التفريق:</b> اختلاف انحراف الألوان في المنشور (البنفسجي ينحرف أكثر من الأحمر لأن <bdi>n</bdi> له أكبر).</li>
+    <li><b>السراب:</b> انكسار تدريجي للضوء في طبقات هواء ذات درجات حرارة مختلفة.</li>
+  </ul>
+  <div class="ex-box">
+    <b>مسألة 1 (قانون سنل):</b> شعاع ضوئي ينتقل من الهواء (<bdi>n₁ = 1.00</bdi>) إلى الماء (<bdi>n₂ = 1.33</bdi>) بزاوية <bdi>30°</bdi> ← <bdi>sin θ₂ = 0.5 / 1.33 = 0.376</bdi> ← <bdi>θ₂ ≈ 22.1°</bdi>.<br>
+    <b>مسألة 2 (معامل الانكسار والسرعة):</b> سرعة الضوء في زجاج <bdi>2×10⁸ m/s</bdi> ← <bdi>n = 3×10⁸ / 2×10⁸ = 1.5</bdi>.<br>
+    <b>مسألة 3 (الزاوية الحرجة):</b> الحد الفاصل بين الماس (<bdi>n₁ = 2.42</bdi>) والهواء (<bdi>n₂ = 1.00</bdi>) ← <bdi>sin θc = 1 / 2.42 = 0.413</bdi> ← <bdi>θc ≈ 24.4°</bdi>.
+  </div>
+</div>
+
+<figure class="fig">
+<svg viewBox="0 0 380 155" width="380" height="155" aria-label="انكسار الضوء">
+  <rect x="10" y="10" width="360" height="68" fill="#e0f2fe" fill-opacity="0.35"/>
+  <rect x="10" y="78" width="360" height="68" fill="#93c5fd" fill-opacity="0.35"/>
+  <line x1="10" y1="78" x2="370" y2="78" stroke="#3b4cca" stroke-width="2"/>
+  <line x1="190" y1="14" x2="190" y2="142" stroke="#56627a" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="90" y1="20" x2="190" y2="78" stroke="#ef4444" stroke-width="2.5"/>
+  <line x1="190" y1="78" x2="245" y2="140" stroke="#ef4444" stroke-width="2.5"/>
+  <text x="20" y="34" font-size="12" fill="currentColor">وسط 1 (n₁)</text>
+  <text x="20" y="136" font-size="12" fill="currentColor">وسط 2 (n₂)</text>
+</svg>
+<figcaption>انكسار الضوء عند الحد الفاصل وتغير زاويته.</figcaption>
+</figure>
+
+<h3>1-2 العدسات المحدبة والمقعرة</h3>
+<div class="lesson-card">
+  <div class="summary-box">
+    <b>📋 ملخص الدرس 1-2:</b>
+    العدسة المحدبة (مجمّعة، <bdi>f &gt; 0</bdi>) تكوّن صوراً حقيقية مقلوبة إذا كان الجسم أبعد من البؤرة، وصورة خيالية معتدلة مكبرة إذا كان أقرب من البؤرة. العدسة المقعرة (مفرّقة، <bdi>f &lt; 0</bdi>) تكوّن دائماً صورة خيالية معتدلة مصغرة في أي موضع.
+  </div>
+  <div class="law">• <bdi>1/f = 1/do + 1/di</bdi> &nbsp;|&nbsp; • <bdi>m = hi/ho = −di/do</bdi></div>
+  <table>
+    <thead><tr><th>النوع</th><th>البعد البؤري</th><th>موضع الجسم</th><th>صفات الصورة</th></tr></thead>
+    <tbody>
+      <tr><td>محدبة</td><td><bdi>f &gt; 0</bdi></td><td>أبعد من <bdi>2F</bdi></td><td>حقيقية، مقلوبة، مصغرة</td></tr>
+      <tr><td>محدبة</td><td><bdi>f &gt; 0</bdi></td><td>عند <bdi>2F</bdi></td><td>حقيقية، مقلوبة، مساوية</td></tr>
+      <tr><td>محدبة</td><td><bdi>f &gt; 0</bdi></td><td>بين <bdi>F</bdi> و <bdi>2F</bdi></td><td>حقيقية، مقلوبة، مكبرة</td></tr>
+      <tr><td>محدبة</td><td><bdi>f &gt; 0</bdi></td><td>أقرب من <bdi>F</bdi></td><td>خيالية، معتدلة، مكبرة</td></tr>
+      <tr><td>مقعرة</td><td><bdi>f &lt; 0</bdi></td><td>أي موضع</td><td>خيالية، معتدلة، مصغرة</td></tr>
+    </tbody>
+  </table>
+  <div class="ex-box">
+    <b>مسألة 1 (بُعد الصورة):</b> عدسة محدبة <bdi>f = 10 cm</bdi>، جسم على بُعد <bdi>do = 30 cm</bdi> ← <bdi>1/di = 1/10 − 1/30 = 2/30</bdi> ← <bdi>di = 15 cm</bdi> (حقيقية).<br>
+    <b>مسألة 2 (التكبير):</b> في المسألة السابقة <bdi>m = −15 / 30 = −0.5</bdi> (مقلوبة ومصغرة للنصف).<br>
+    <b>مسألة 3 (عدسة مقعرة):</b> <bdi>f = −12 cm</bdi>، <bdi>do = 24 cm</bdi> ← <bdi>1/di = −1/12 − 1/24 = −3/24</bdi> ← <bdi>di = −8 cm</bdi> (خيالية).
+  </div>
+</div>
+
+<h3>1-3 تطبيقات العدسات</h3>
+<div class="lesson-card">
+  <div class="summary-box">
+    <b>📋 ملخص الدرس 1-3:</b>
+    تُستخدم العدسات في تصحيح عيوب الإبصار (مقعرة لقصر النظر، محدبة لطول النظر، أسطوانية للابؤرية) وفي الأجهزة البصرية مثل المجهر المركب (تكبير الأجسام الدقيقة) والمنظار الفلكي الكاسر (تكبير الأجسام البعيدة).
+  </div>
+  <div class="ex-box">
+    <b>مسألة 1 (عيب إبصار):</b> تتكون صورة جسم أمام الشبكية ← السبب قصر نظر ← العلاج عدسة مقعرة.<br>
+    <b>مسألة 2 (تكبير مركب):</b> إذا كان تكبير الشيئية <bdi>m₁ = 10</bdi> وتكبير العينية <bdi>m₂ = 5</bdi> ← التكبير الكلي <bdi>m = 10 × 5 = 50</bdi>.
+  </div>
+</div>
+</details>
+
+<!-- ==================== الوحدة 2 ==================== -->
+<details>
+<summary>2. التداخل والحيود</summary>
+
+<h3>2-1 التداخل</h3>
+<div class="lesson-card">
+  <div class="summary-box">
+    <b>📋 ملخص الدرس 2-1:</b>
+    ينتج التداخل عن تراكب موجات مترابطة. في الشق المزدوج يكون التداخل بناءً (مضيئاً) عند <bdi>δ = mλ</bdi> وهداماً (معتماً) عند <bdi>δ = (m+½)λ</bdi>، والهدب المركزي دائماً مضيء. في الأغشية الرقيقة يعتمد التداخل على سُمك الغشاء ومعامل انكساره.
+  </div>
+  <div class="law">• <bdi>x = mλL / d</bdi> &nbsp;|&nbsp; • بناء: <bdi>δ = mλ</bdi> &nbsp;|&nbsp; • هدام: <bdi>δ = (m + ½)λ</bdi></div>
+  <div class="ex-box">
+    <b>مسألة 1 (موقع الهدب):</b> <bdi>λ = 600×10⁻⁹ m</bdi>، <bdi>L = 1.0 m</bdi>، <bdi>d = 0.3×10⁻³ m</bdi>، <bdi>m = 1</bdi> ← <bdi>x = 2×10⁻³ m = 2 mm</bdi>.<br>
+    <b>مسألة 2 (فرق المسار):</b> إذا كان فرق المسار <bdi>1.5 λ</bdi> ← <bdi>(1 + 0.5)λ</bdi> ← تداخل هدام (هدب معتم).
+  </div>
+</div>
+
+<h3>2-2 الحيود</h3>
+<div class="lesson-card">
+  <div class="summary-box">
+    <b>📋 ملخص الدرس 2-2:</b>
+    الحيود انحناء الضوء حول الحواجز أو الفتحات الضيقة. محزوز الحيود يفصل الضوء إلى أطياف حادة بدقة أعلى من المنشور، ومعيار ريليه يحدد إمكانية تمييز مصدرين متقاربين بناءً على قطر الفتحة والطول الموجي.
+  </div>
+  <div class="law">• <bdi>d sin θ = mλ</bdi> &nbsp;|&nbsp; • <bdi>d = 1 / N</bdi> &nbsp;|&nbsp; • ريليه: <bdi>x = 1.22 λL / D</bdi></div>
+  <div class="ex-box">
+    <b>مسألة 1 (ثابت المحزوز):</b> محزوز به <bdi>500 خط/mm</bdi> ← <bdi>N = 5×10⁵ m⁻¹</bdi> ← <bdi>d = 2×10⁻⁶ m</bdi>.<br>
+    <b>مسألة 2 (زاوية الحيود):</b> <bdi>d = 2×10⁻⁶ m</bdi>، <bdi>λ = 500×10⁻⁹ m</bdi>، <bdi>m = 1</bdi> ← <bdi>sin θ = 0.25</bdi> ← <bdi>θ ≈ 14.5°</bdi>.
+  </div>
+</div>
+</details>
+
+<!-- ==================== الوحدة 3 ==================== -->
+<details>
+<summary>3. الكهرباء الساكنة</summary>
+
+<h3>3-1 الشحنة الكهربائية</h3>
+<div class="lesson-card">
+  <div class="summary-box">
+    <b>📋 ملخص الدرس 3-1:</b>
+    الشحنة الكهربائية مكمّاة ومحفوظة، وتنتقل الإلكترونات فقط عند شحن الأجسام بالدلك أو التوصيل أو الحث. الموصلات تسمح بحركة الإلكترونات بحرية والعوازل تقيدها.
+  </div>
+  <div class="law">• <bdi>q = n · e</bdi> حيث <bdi>e = 1.6×10⁻¹⁹ C</bdi></div>
+  <div class="ex-box">
+    <b>مسألة 1 (تكمية الشحنة):</b> عدد الإلكترونات الفائضة <bdi>n = 5×10¹²</bdi> ← <bdi>q = 5×10¹² × 1.6×10⁻¹⁹ = 8×10⁻⁷ C</bdi>.<br>
+    <b>مسألة 2 (حفظ الشحنة):</b> كرتان متماثلتان شحنتاهما <bdi>+6 μC</bdi> و <bdi>−2 μC</bdi> تلامستا ثم انفصلتا ← كل منهما <bdi>(+6 − 2)/2 = +2 μC</bdi>.
+  </div>
+</div>
+
+<h3>3-2 القوة الكهربائية</h3>
+<div class="lesson-card">
+  <div class="summary-box">
+    <b>📋 ملخص الدرس 3-2:</b>
+    قانون كولوم يحدد القوة المتبادلة بين شحنتين نقطيتين: تتناسب طردياً مع حاصل ضرب مقدار الشحنتين وعكسياً مع مربع المسافة بينهما.
+  </div>
+  <div class="law">• <bdi>F = K |q₁ q₂| / r²</bdi> حيث <bdi>K = 9×10⁹ N·m²/C²</bdi></div>
+  <div class="ex-box">
+    <b>مسألة 1 (قانون كولوم):</b> <bdi>q₁ = q₂ = 1 μC</bdi>، <bdi>r = 1 m</bdi> ← <bdi>F = 9×10⁹ × 10⁻¹² / 1 = 9×10⁻³ N</bdi>.<br>
+    <b>مسألة 2 (النسبة):</b> إذا زادت المسافة إلى 3 أمثال ← القوة تصبح <bdi>1/9</bdi> من قيمتها الأصلية.
+  </div>
+</div>
+</details>
+
+<!-- ==================== الوحدة 4 ==================== -->
+<details>
+<summary>4. المجالات الكهربائية</summary>
+
+<h3>4-1 توليد المجالات وقياسها</h3>
+<div class="lesson-card">
+  <div class="summary-box">
+    <b>📋 ملخص الدرس 4-1:</b>
+    المجال الكهربائي خاصية للفضاء حول الشحنة تُقاس بشحنة اختبار موجبة. خطوط المجال تخرج من الموجب وتدخل السالب، وفي المجال المنتظم بين لوحين <bdi>E = ΔV / d</bdi> والشغل العمودي على الخطوط يساوي صفراً.
+  </div>
+  <div class="law">• <bdi>E = F/q′</bdi> &nbsp;|&nbsp; • <bdi>E = K|q|/r²</bdi> &nbsp;|&nbsp; • <bdi>E = ΔV/d</bdi> &nbsp;|&nbsp; • <bdi>ΔV = W/q</bdi></div>
+  <div class="ex-box">
+    <b>مسألة 1 (مجال منتظم):</b> فرق جهد <bdi>120 V</bdi> بين لوحين المسافة بينهما <bdi>0.04 m</bdi> ← <bdi>E = 120 / 0.04 = 3000 N/C</bdi>.<br>
+    <b>مسألة 2 (قوة على شحنة):</b> شحنة <bdi>2×10⁻⁶ C</bdi> في مجال <bdi>500 N/C</bdi> ← <bdi>F = 2×10⁻⁶ × 500 = 1×10⁻³ N</bdi>.
+  </div>
+</div>
+
+<h3>4-2 تطبيقات المجالات</h3>
+<div class="lesson-card">
+  <div class="summary-box">
+    <b>📋 ملخص الدرس 4-2:</b>
+    استُخدم المجال الكهربائي في تجربة ميليكان لقياس شحنة الإلكترون (<bdi>qE = mg</bdi>). داخل الموصل المتزن <bdi>E = 0</bdi>. المكثف يخزن شحنة وسعته <bdi>C = q/ΔV</bdi> تعتمد على الأبعاد والعازل فقط.
+  </div>
+  <div class="law">• <bdi>qE = mg</bdi> &nbsp;|&nbsp; • <bdi>C = q / ΔV</bdi></div>
+  <div class="ex-box">
+    <b>مسألة 1 (سعة مكثف):</b> شحنة <bdi>6×10⁻⁶ C</bdi> عند جهد <bdi>12 V</bdi> ← <bdi>C = 6×10⁻⁶ / 12 = 5×10⁻⁷ F</bdi>.<br>
+    <b>مسألة 2 (اتزان قطرة):</b> قطرة معلقة في مجال <bdi>E</bdi> ← <bdi>q = mg / E</bdi>.
+  </div>
+</div>
+</details>
+</section>
+
+<section id="mohamed" hidden>
+  <div class="lesson-card">
+    <h3>محمد زيادة — شروحات مكثفة ومفاتيح حل</h3>
+    <p class="mute">ملخصات مركزة بأسلوب الاختبارات التحصيلية والنهائية لكل وحدة.</p>
+  </div>
+  <details open>
+    <summary>مفتاح 1: الانكسار والعدسات (محمد زيادة)</summary>
+    <ul>
+      <li><b>قاعدة السرعة والمعامل:</b> إذا كبر <bdi>n</bdi> صغرت <bdi>v</bdi> وصغرت <bdi>λ</bdi>، و<bdi>f</bdi> ثابت.</li>
+      <li><b>الزاوية الحرجة:</b> لا توجد إلا عند الانتقال من وسط أكبر <bdi>n</bdi> إلى أصغر <bdi>n</bdi>.</li>
+      <li><b>قاعدة الإشارات السريعة:</b> أي صورة خيالية في عدسة تكون معتدلة، وأي صورة حقيقية تكون مقلوبة.</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>مفتاح 2: التداخل والحيود (محمد زيادة)</summary>
+    <ul>
+      <li><b>الفرق الذهبي:</b> في الشق المزدوج <bdi>mλ</bdi> مضيء، وفي الشق المفرد <bdi>mλ</bdi> معتم.</li>
+      <li><b>تباعد الأهداب:</b> طردي مع <bdi>λ</bdi> و<bdi>L</bdi>، عكسي مع <bdi>d</bdi> (أو <bdi>w</bdi>).</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>مفتاح 3 و4: الكهرباء الساكنة والمجالات (محمد زيادة)</summary>
+    <ul>
+      <li><b>نسبة كولوم:</b> غيّر <bdi>r</bdi> فقط ← ربّع واقلب (<bdi>1/r²</bdi>).</li>
+      <li><b>سعة المكثف:</b> لا تتغير بتغيير الشحنة أو الجهد، بل بالأبعاد ونوع العازل.</li>
+      <li><b>السطح المعدني المتزن:</b> المجال بالداخل صفر، وخطوط المجال عمودية على السطح.</li>
+    </ul>
+  </details>
+</section>
+
+<section id="mquiz" hidden>
+  <div class="lesson-card">
+    <h3>اختبارات محمد زيادة — نماذج تدريبية</h3>
+    <div class="actions">
+      <button id="mTest1Btn" type="button">نموذج 1 (بصريات)</button>
+      <button id="mTest2Btn" type="button">نموذج 2 (كهرباء ومجالات)</button>
+      <button id="mCheckBtn" type="button">تصحيح النموذج</button>
+    </div>
+    <div id="mQuizBox"></div>
+    <div id="mQuizScore"></div>
+  </div>
+</section>
+
+<section id="quiz" hidden>
+  <div class="actions">
+    <button id="regen20" type="button">🔄 تحديث وتوليد 20 سؤال جديد</button>
+    <button id="shuffleOpts" type="button">🔀 خلط الخيارات</button>
+    <button id="restartQ" type="button">إعادة المحاولة</button>
+  </div>
+  <div class="q-strip" id="qStrip"></div>
+  <div id="qBox"></div>
+  <div class="actions">
+    <button id="prevQ" type="button">السابق</button>
+    <button id="nextQ" type="button">التالي</button>
+  </div>
+  <div id="qRes"></div>
+</section>
+</main>
+
+<script>
+const tabs = [['tL','learn'],['tM','mohamed'],['tMQ','mquiz'],['tQ','quiz']];
+tabs.forEach(([b,s]) => {
+  document.getElementById(b).addEventListener('click', () => {
+    tabs.forEach(([btn,sec]) => {
+      document.getElementById(btn).setAttribute('aria-pressed', btn === b ? 'true' : 'false');
+      document.getElementById(sec).hidden = sec !== s;
+    });
+  });
+});
+
+document.getElementById('themeBtn').addEventListener('click', () => {
+  const r = document.documentElement;
+  r.setAttribute('data-theme', r.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+});
+
+document.getElementById('expandAll').addEventListener('click', () => {
+  document.querySelectorAll('#learn details').forEach(d => d.open = true);
+});
+document.getElementById('collapseAll').addEventListener('click', () => {
+  document.querySelectorAll('#learn details').forEach(d => d.open = false);
+});
+
+const mModels = {
+  1: [
+    {q:'نموذج 1 (1): ينكسر الضوء مقترباً من العمود المقام عندما ينتقل إلى وسط:', opts:['أقل معامل انكسار','أكبر معامل انكسار','له نفس المعامل'], ans:1},
+    {q:'نموذج 1 (2): في العدسة المقعرة، موقع الصورة دائماً:', opts:['حقيقية خلف العدسة','خيالية في جهة الجسم','عند البؤرة فقط'], ans:1},
+    {q:'نموذج 1 (3): يُصحّح طول النظر بعدسة:', opts:['محدبة','مقعرة','أسطوانية'], ans:0}
+  ],
+  2: [
+    {q:'نموذج 2 (1): الشحنة المنقولة أثناء الدلك هي:', opts:['البروتونات','الإلكترونات','النيوترونات'], ans:1},
+    {q:'نموذج 2 (2): إذا قلّت المسافة بين شحنتين إلى النصف تزداد القوة إلى:', opts:['الضعف','4 أمثال','الربع'], ans:1},
+    {q:'نموذج 2 (3): المجال الكهربائي داخل كرة موصلة مشحونة في حالة اتزان:', opts:['أكبر ما يمكن','يساوي صفراً','يساوي الجهد'], ans:1}
+  ]
+};
+let currentModel = 1;
+const mAnswers = {1:{}, 2:{}};
+
+function renderMQuiz(){
+  const list = mModels[currentModel];
+  document.getElementById('mQuizBox').innerHTML = list.map((item, qi) => `
+    <div class="m-test-q">
+      <div><b>${item.q}</b></div>
+      ${item.opts.map((o, oi) => {
+        const checked = mAnswers[currentModel][qi] === oi ? 'checked' : '';
+        return `<label style="display:block;margin:6px 0;cursor:pointer"><input type="radio" name="mq${currentModel}_${qi}" value="${oi}" ${checked}> ${o}</label>`;
+      }).join('')}
+    </div>
+  `).join('');
+  document.querySelectorAll(`#mQuizBox input[type=radio]`).forEach(inp => {
+    inp.addEventListener('change', () => {
+      const parts = inp.name.split('_')[1];
+      mAnswers[currentModel][Number(parts)] = Number(inp.value);
+    });
+  });
+  document.getElementById('mQuizScore').innerHTML = '';
+}
+
+document.getElementById('mTest1Btn').addEventListener('click', () => { currentModel = 1; renderMQuiz(); });
+document.getElementById('mTest2Btn').addEventListener('click', () => { currentModel = 2; renderMQuiz(); });
+document.getElementById('mCheckBtn').addEventListener('click', () => {
+  const list = mModels[currentModel];
+  let ok = 0;
+  list.forEach((item, i) => { if (mAnswers[currentModel][i] === item.ans) ok++; });
+  document.getElementById('mQuizScore').innerHTML = `<div class="law">نتيجة النموذج ${currentModel}: <b>${ok} / ${list.length}</b></div>`;
+});
+renderMQuiz();
+
+const questionBank = [
+  {unit:'انكسار الضوء', q:'عند انتقال الضوء من الهواء إلى الماء، أي الكميات التالية لا تتغير؟', opts:['السرعة','الطول الموجي','التردد','زاوية الانكسار'], ans:2, exp:'التردد يعتمد على المصدر فقط.'},
+  {unit:'انكسار الضوء', q:'معامل الانكسار للوسط يساوي النسبة بين سرعة الضوء في الفراغ و:', opts:['سرعته في الوسط','تردده','طوله الموجي','زاوية السقوط'], ans:0, exp:'n = c / v.'},
+  {unit:'انكسار الضوء', q:'يحدث الانعكاس الكلي الداخلي عندما تكون زاوية السقوط:', opts:['أصغر من الحرجة','أكبر من الحرجة','تساوي صفراً','تساوي 90°'], ans:1, exp:'يجب أن تتجاوز الزاوية الحرجة في وسط أكبر معامل.'},
+  {unit:'العدسات', q:'العدسة المقعرة تكوّن دائماً صورة:', opts:['حقيقية مقلوبة','خيالية معتدلة مصغرة','حقيقية مكبرة','خيالية مكبرة'], ans:1, exp:'العدسة المفرّقة تعطي صورة خيالية معتدلة مصغرة.'},
+  {unit:'العدسات', q:'إذا وُضع جسم على بُعد يساوي ضعف البعد البؤري (2F) أمام عدسة محدبة تتكون صورة:', opts:['مساوية ومقلوبة','مصغرة ومعتدلة','خيالية مكبرة','في المالانهاية'], ans:0, exp:'عند 2F تكون الصورة حقيقية مقلوبة ومساوية للجسم.'},
+  {unit:'تطبيقات العدسات', q:'يُصحّح قصر النظر باستخدام عدسة:', opts:['مقعرة','محدبة','أسطوانية','مستوية'], ans:0, exp:'تفرّق الأشعة لتصل إلى الشبكية.'},
+  {unit:'تطبيقات العدسات', q:'يُصحّح طول النظر باستخدام عدسة:', opts:['مقعرة','محدبة','منشورية','عازلة'], ans:1, exp:'تجمع الأشعة لتقع على الشبكية.'},
+  {unit:'التداخل', q:'الهدب المركزي (m = 0) في تجربة الشق المزدوج:', opts:['معتماً دائماً','مضيئاً دائماً','متغيراً','معدوماً'], ans:1, exp:'فرق المسار يساوي صفراً فتداخل بناء.'},
+  {unit:'التداخل', q:'شرط التداخل البناء في الشق المزدوج لفرق المسار δ:', opts:['δ = mλ','δ = (m+½)λ','δ = λ/4','δ = 0.5m'], ans:0, exp:'δ = mλ للأهداب المضيئة.'},
+  {unit:'التداخل', q:'يزداد تباعد الأهداب في تجربة يونج بزيادة:', opts:['المسافة بين الشقين','الطول الموجي','معامل الانكسار','القدرة'], ans:1, exp:'x = mλL/d يتناسب طردياً مع λ.'},
+  {unit:'الحيود', q:'يستخدم محزوز الحيود لـ:', opts:['تحليل الضوء إلى أطياف','تجميع الحرارة','زيادة الكتلة','قياس الزمن'], ans:0, exp:'يفصل الأطوال الموجية بدقة عالية.'},
+  {unit:'الحيود', q:'تتحسن قوة التمييز البصري لمعيار ريليه بـ:', opts:['زيادة قطر الفتحة','تقليل قطر الفتحة','زيادة λ','تقليل الإضاءة'], ans:0, exp:'x = 1.22 λL / D يقل بزيادة D.'},
+  {unit:'الشحنة الكهربائية', q:'تُشحن الأجسام بالدلك نتيجة انتقال:', opts:['الإلكترونات','البروتونات','النيوترونات','الأنوية'], ans:0, exp:'الإلكترونات هي المسؤولة عن الشحن.'},
+  {unit:'الشحنة الكهربائية', q:'شحنة الإلكترون الأساسية تساوي تقريباً:', opts:['1.6×10⁻¹⁹ C','9×10⁹ C','3×10⁸ C','6.6×10⁻³⁴ C'], ans:0, exp:'e = 1.6×10⁻¹⁹ C.'},
+  {unit:'القوة الكهربائية', q:'إذا تضاعفت المسافة بين شحنتين، فإن قوة كولوم:', opts:['تقل إلى الربع','تتضاعف','تقل إلى النصف','تبقى ثابتة'], ans:0, exp:'العلاقة عكسية مع مربع المسافة.'},
+  {unit:'القوة الكهربائية', q:'الشحنات المتشابهة تتنافر والمختلفة:', opts:['تتجاذب','تتنافر','تتعادل','تنعدم'], ans:0, exp:'قانون الشحنات الأساسي.'},
+  {unit:'المجالات الكهربائية', q:'تخرج خطوط المجال الكهربائي من الشحنة:', opts:['الموجبة','السالبة','المتعادلة','الساكنة'], ans:0, exp:'من الموجب إلى السالب.'},
+  {unit:'المجالات الكهربائية', q:'وحدة شدة المجال الكهربائي هي:', opts:['N/C','J·s','Ω','Wb'], ans:0, exp:'E = F/q وحدتها N/C أو V/m.'},
+  {unit:'المجالات الكهربائية', q:'في المجال المنتظم، الشغل المبذول لتحريك شحنة عمودياً على الخطوط يساوي:', opts:['صفراً','qEd','ΔV','kQ'], ans:0, exp:'cos(90°) = 0.'},
+  {unit:'المجالات الكهربائية', q:'سعة المكثف الكهربائي C تعتمد على:', opts:['الأبعاد ونوع العازل','الشحنة فقط','الجهد فقط','التيار'], ans:0, exp:'لا تتغير بتغيير الشحنة أو الجهد.'},
+  {unit:'انكسار الضوء', q:'إذا سقط ضوء عمودياً على سطح فاصل فإنه:', opts:['ينكسر دون انحراف','ينعكس كلياً','يتحلل لألوان','يتوقف'], ans:0, exp:'θ₁ = 0 فتكون θ₂ = 0.'},
+  {unit:'العدسات', q:'في معادلة العدسات، الإشارة السالبة لبُعد الصورة di تعني أن الصورة:', opts:['خيالية','حقيقية','مقلوبة دائماً','عند 2F'], ans:0, exp:'di < 0 تدل على صورة خيالية.'},
+  {unit:'المجالات الكهربائية', q:'المجال الكهربائي داخل موصل كروي في حالة اتزان يساوي:', opts:['صفراً','قيمة عظمى','نصف الجهد','ثابت كولوم'], ans:0, exp:'تستقر الشحنات على السطح الخارجي.'}
+];
+
+function shuffleArray(arr){
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+let active20 = [];
+let idx = 0;
+let chosen = [];
+
+function build20(shuffleChoices = false){
+  const pool = shuffleArray(questionBank).slice(0, 20);
+  active20 = pool.map(item => {
+    if (!shuffleChoices) return { ...item };
+    const pairs = item.opts.map((txt, i) => ({ txt, isAns: i === item.ans }));
+    const sh = shuffleArray(pairs);
+    return { ...item, opts: sh.map(p => p.txt), ans: sh.findIndex(p => p.isAns) };
+  });
+  chosen = Array(20).fill(null);
+  idx = 0;
+  renderStrip(); renderQ(); renderScore();
+}
+
+function renderStrip(){
+  const strip = document.getElementById('qStrip');
+  strip.innerHTML = active20.map((item, i) => {
+    let cls = 'q-dot';
+    if (i === idx) cls += ' cur';
+    if (chosen[i] !== null) cls += (chosen[i] === item.ans ? ' done-ok' : ' done-no');
+    return `<button type="button" class="${cls}" data-q="${i}">${i+1}</button>`;
+  }).join('');
+  strip.querySelectorAll('button').forEach(b => {
+    b.addEventListener('click', () => { idx = Number(b.dataset.q); renderStrip(); renderQ(); });
+  });
+}
+
+function renderQ(){
+  const item = active20[idx];
+  const box = document.getElementById('qBox');
+  box.innerHTML = `
+    <div class="lesson-card">
+      <span class="badge">${item.unit}</span>
+      <span class="mute">سؤال ${idx+1} من 20</span>
+      <h3>${item.q}</h3>
+      ${item.opts.map((o, i) => {
+        let cls = 'opt';
+        if (chosen[idx] !== null) {
+          if (i === item.ans) cls += ' ok';
+          else if (i === chosen[idx]) cls += ' no';
+        }
+        return `<button class="${cls}" type="button" data-i="${i}">${o}</button>`;
+      }).join('')}
+      ${chosen[idx] !== null ? `<div class="law"><b>التفسير:</b> ${item.exp}</div>` : ''}
+    </div>
+  `;
+  box.querySelectorAll('button.opt').forEach(btn => {
+    btn.addEventListener('click', () => {
+      chosen[idx] = Number(btn.dataset.i);
+      renderStrip(); renderQ(); renderScore();
+    });
+  });
+}
+
+function renderScore(){
+  const answered = chosen.filter(v => v !== null).length;
+  const correct = chosen.filter((v, i) => v === active20[i].ans).length;
+  const pct = Math.round((correct / 20) * 100);
+  document.getElementById('qRes').innerHTML = `
+    <div class="pct-box">
+      <div class="mute">تمت إجابة ${answered} من 20</div>
+      <p class="pct">${pct}%</p>
+      <div class="pct-bar"><div class="pct-fill" style="width:${pct}%;background:var(--acc)"></div></div>
+      <div class="mute">الدرجة: ${correct} / 20</div>
+    </div>
+  `;
+}
+
+document.getElementById('regen20').addEventListener('click', () => build20(true));
+document.getElementById('shuffleOpts').addEventListener('click', () => {
+  active20 = active20.map(item => {
+    const pairs = item.opts.map((txt, i) => ({ txt, isAns: i === item.ans }));
+    const sh = shuffleArray(pairs);
+    return { ...item, opts: sh.map(p => p.txt), ans: sh.findIndex(p => p.isAns) };
+  });
+  chosen.fill(null); idx = 0; renderStrip(); renderQ(); renderScore();
+});
+document.getElementById('restartQ').addEventListener('click', () => {
+  chosen.fill(null); idx = 0; renderStrip(); renderQ(); renderScore();
+});
+document.getElementById('prevQ').addEventListener('click', () => {
+  idx = (idx - 1 + 20) % 20; renderStrip(); renderQ();
+});
+document.getElementById('nextQ').addEventListener('click', () => {
+  idx = (idx + 1) % 20; renderStrip(); renderQ();
+});
+
+build20(false);
+</script>
+</body>
+</html>
